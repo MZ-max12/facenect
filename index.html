@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FaceNect - The Future of Attendance</title>
+    <style>
+        /* --- Brand Colors --- */
+        :root {
+            --primary: #2563eb; /* Professional Blue */
+            --dark: #111827;    /* Deep Black/Blue */
+            --light: #f3f4f6;
+            --white: #ffffff;
+        }
+
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--white);
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+        a { text-decoration: none; transition: 0.3s; }
+        ul { list-style: none; padding: 0; }
+
+        /* --- Navigation --- */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+        .logo { font-size: 1.8rem; font-weight: 800; color: var(--dark); }
+        .logo span { color: var(--primary); }
+        
+        .nav-links a { margin-left: 25px; color: #555; font-weight: 500; }
+        .nav-links a:hover { color: var(--primary); }
+        
+        .btn-nav {
+            background-color: var(--dark);
+            color: white !important;
+            padding: 10px 20px;
+            border-radius: 50px;
+        }
+        .btn-nav:hover { opacity: 0.9; }
+
+        /* --- Hero Section --- */
+        .hero {
+            display: flex;
+            align-items: center;
+            padding: 100px 0;
+            gap: 50px;
+        }
+        
+        .hero-content { flex: 1; }
+        .hero-content h1 { 
+            font-size: 3.5rem; 
+            line-height: 1.1; 
+            margin-bottom: 20px; 
+            color: var(--dark); 
+        }
+        .hero-content p { 
+            font-size: 1.2rem; 
+            color: #666; 
+            margin-bottom: 30px; 
+            max-width: 500px;
+        }
+
+        .btn-main {
+            display: inline-block;
+            background-color: var(--primary);
+            color: white;
+            padding: 18px 40px;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            box-shadow: 0 10px 25px rgba(37, 99, 235, 0.3);
+        }
+        .btn-main:hover { transform: translateY(-3px); }
+
+        .hero-image {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+        }
+        
+        /* Product Mockup Box */
+        .product-card {
+            background: linear-gradient(135deg, #fdfdfd 0%, #f3f4f6 100%);
+            border: 1px solid #eee;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.1);
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+        }
+        .face-scan-animation {
+            width: 100px;
+            height: 100px;
+            background: #ddd;
+            border-radius: 50%;
+            margin: 0 auto 20px auto;
+            position: relative;
+            border: 4px solid var(--primary);
+        }
+        /* Simple scanning line animation */
+        .face-scan-animation::after {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; height: 2px;
+            background: var(--primary);
+            animation: scan 1.5s infinite ease-in-out;
+        }
+        @keyframes scan { 0% {top: 10%;} 50% {top: 90%;} 100% {top: 10%;} }
+
+        /* --- Stats Section --- */
+        .stats {
+            background-color: var(--dark);
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+        .stat-item h3 { font-size: 2.5rem; margin: 0; color: var(--primary); }
+        .stat-item p { margin: 5px 0 0; opacity: 0.8; }
+
+        /* --- Footer --- */
+        footer {
+            padding: 50px 0;
+            text-align: center;
+            border-top: 1px solid #eee;
+            margin-top: 50px;
+            color: #888;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .hero { flex-direction: column; text-align: center; padding: 50px 0; }
+            .hero-content h1 { font-size: 2.5rem; }
+            .stats-grid { grid-template-columns: 1fr; gap: 40px; }
+            .nav-links { display: none; } /* Hide links on small screens for simplicity */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <nav>
+            <div class="logo">Face<span>Nect</span></div>
+            <div class="nav-links">
+                <a href="#">Product</a>
+                <a href="#">Solutions</a>
+                <a href="#">Pricing</a>
+                <a href="#" class="btn-nav">Contact Sales</a>
+            </div>
+        </nav>
+    </div>
+
+    <div class="container">
+        <header class="hero">
+            <div class="hero-content">
+                <h1>Secure Attendance in the Blink of an Eye.</h1>
+                <p>FaceNect eliminates manual tracking. Our AI-driven system ensures 100% accuracy for schools and businesses.</p>
+                <a href="#" class="btn-main">Get a Quote</a>
+            </div>
+            
+            <div class="hero-image">
+                <div class="product-card">
+                    <div class="face-scan-animation"></div>
+                    <h3>FaceNect Pro</h3>
+                    <p style="font-size: 0.9rem;">Status: <span style="color: green; font-weight: bold;">Active</span></p>
+                    <p style="font-size: 0.9rem;">Accuracy: <strong>99.8%</strong></p>
+                    <div style="margin-top: 20px; background: #eee; height: 10px; border-radius: 5px; width: 80%; margin-left: auto; margin-right: auto;">
+                        <div style="background: var(--primary); width: 70%; height: 100%; border-radius: 5px;"></div>
+                    </div>
+                    <p style="font-size: 0.8rem; color: #888; margin-top: 5px;">Processing Data...</p>
+                </div>
+            </div>
+        </header>
+    </div>
+
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3>0.5s</h3>
+                    <p>Recognition Speed</p>
+                </div>
+                <div class="stat-item">
+                    <h3>100%</h3>
+                    <p>Paperless Logging</p>
+                </div>
+                <div class="stat-item">
+                    <h3>24/7</h3>
+                    <p>Automated Security</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 FaceNect Technologies. All rights reserved.</p>
+            <p style="font-size: 0.9rem;">Privacy Policy | Terms of Service</p>
+        </div>
+    </footer>
+
+</body>
+</html>
